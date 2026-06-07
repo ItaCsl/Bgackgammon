@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">bgackgammon</string>
+    <string name="game_over_message">MATCH OVER</string>
+    <string name="session_over_message">GAME OVER</string>
+    <string name="black_win_message">BLACK WINS</string>
+    <string name="white_win_message">WHITE WINS</string>
+    <string name="tie">TIE</string>
+    <string name="gammon_bonus_message">By a Gammon</string>
+    <string name="backgammon_bonus_message">By a Backgammon</string>
+    <string name="black_player">BLACK</string>
+    <string name="white_player">WHITE</string>
+    <string name="game_title">BACKGAMMON</string>
+    <string name="no_legal_moves_left">NO LEGAL\n MOVES LEFT</string>
+</resources>

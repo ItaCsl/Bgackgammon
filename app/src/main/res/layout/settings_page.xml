@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:background="@drawable/settings_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_gravity="center"
+            android:gravity="center">
+
+            <ImageButton
+                android:layout_width="600dp"
+                android:layout_height="80dp"
+                android:layout_margin="20dp"
+                android:src="@drawable/restart_game_button"
+                android:onClick="onStartGameClick"/>
+
+            <ImageButton
+                android:layout_width="600dp"
+                android:layout_height="80dp"
+                android:layout_margin="20dp"
+                android:src="@drawable/end_session_button"
+                android:onClick="onBackHomeClick"/>
+            <ImageButton
+                android:id="@+id/toggle_flip_button"
+                android:layout_width="600dp"
+                android:layout_height="80dp"
+                android:layout_margin="20dp"
+                android:src="@drawable/flip_board_toggle_off"
+                android:onClick="onToggleBoardFlipCLick"/>
+        </LinearLayout>
+        <ImageButton
+            android:id="@+id/setting_button_settings"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_gravity="end"
+            android:layout_margin="8dp"
+            android:src="@drawable/settings_button"
+            android:background="@null"
+            android:onClick="onToggleSettingsClick"/>
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
